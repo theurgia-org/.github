@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h2 align="center">Theurgia Open Library · <em>Ex fontibus ipsis</em></h2>
+<h2 align="center">Theurgia Library · <em>Ex fontibus ipsis</em></h2>
 
 <p align="center">
   <strong>Open-access parallel-text editions of primary works in Hermetic philosophy, Neoplatonism, Renaissance natural magic, alchemy, Rosicrucianism, and Kabbalah.</strong>
