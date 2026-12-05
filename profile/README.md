@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://library.theurgia.org"><strong>Theurgia Library</strong></a> &nbsp;·&nbsp;
   <a href="https://tamghapress.org"><strong>Tamgha Press</strong></a> &nbsp;·&nbsp;
-  <a href="https://theurgiaorg.substack.com"><strong>Substack</strong></a> &nbsp;·&nbsp;
+  <a href="https://theurgialibrary.substack.com"><strong>Substack</strong></a> &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@theurgiaorg"><strong>YouTube</strong></a>
 </p>
 
